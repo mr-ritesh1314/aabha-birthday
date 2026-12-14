@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Little Surprise</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-color: #fff0f5;
+            text-align: center;
+            font-family: Arial;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 40px;
+        }
+
+        p {
+            color: #704060;
+            font-size: 20px;
+        } 
+
+        #secret {
+            max-width: 500px;
+            margin: 25px auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+            font-size: 22px;
+            color: #d63384;
+            line-height: 1.6;
+            animation: fadeIn 1.5s ease-in-out;
+        } 
+        
+        @keyframes fadeIn {
+            from {opacity: 0;} 
+            to {opacity: 1;} 
+        } 
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    
+        button {
+            background-color: #e88bad;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #d63384;
+        }
+
+        .heart {
+            position: fixed;
+            bottom: 0;
+            z-index: 9999;
+            left: 50%;
+            font-size: 24px;
+            animation: floatUp 3s linear infinite;
+    }
+
+    @keyframes floatUp {
+        0% {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        
+        100% {
+            transform: translateY(-100vh);
+            opacity: 0;
+        }
+    }
+
+.scrapbook {
+    padding: 35px 15px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.scrapbook h2 {
+    color: #d63384;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.memory-card {
+    background: #fffafc;
+    padding: 25px 20px;
+    margin: 20px auto;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(214, 51, 132, 0.12);
+    border: 1px solid #ffe0ed;
+}
+
+.memory-card span {
+    font-size: 35px;
+}
+
+.memory-card h3 {
+    color: #d63384;
+}
+
+.memory-card p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.letter {
+    max-width: 600px;
+    margin: 45px auto;
+    padding: 30px 25px;
+    background: #fff0f5;
+    border: 2px dashed #e8a0bd;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(214, 51, 132, 0.12);
+}
+
+.letter h2 {
+    color: #d63384;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #704060;
+}
+
+.letter h3 {
+    color: #d63384;
+}    
+    
+</style> 
+</head>
+<body>
+
+    <div class="heart" style="left: 15%; animation-delay: 0s;">💖</div>
+    <div class="heart" style="left: 35%; animation-delay: 1s;">💖</div>
+    <div class="heart" style="left: 55%; animation-delay: 2s;">💖</div>
+    <div class="heart" style="left: 75%; animation-delay: 0.5s;">💖</div>
+    <div class="heart" style="left: 90%; animation-delay: 1.5s;">💖</div>
+
+    <h1>Hello, Aabha! 🎀</h1>
+
+    <p>Someone has made a little surprise for you.</p>
+
+    <button onclick="showMessage()">
+        Open your surprise 🎁
+    </button>
+
+    <p id="secret" style="display:none;">
+        Aabha, I hope this year brings you
+        lots of happiness, beautiful memories
+        and reasons to smile! 💗
+    </p>
+
+<section class="scrapbook">
+
+    <h2>A Little Birthday Scrapbook 🌷</h2>
+
+    <div class="memory-card">
+        <span>🌸</span>
+        <h3>A year of possibilities</h3>
+        <p>May this year bring you new adventures and beautiful beginnings.</p>
+    </div>
+
+    <div class="memory-card">
+        <span>🦋</span>
+        <h3>Little things matter</h3>
+        <p>May you always find happiness in the smallest moments.</p>
+    </div>
+
+    <div class="memory-card">
+        <span>✨</span>
+        <h3>Keep shining</h3>
+        <p>Never stop being curious, kind and wonderfully yourself.</p>
+    </div>
+
+</section>
+
+<section class="letter">
+
+    <h2>A little note for you 💌</h2>
+
+    <p>
+        hey Aabha, I just wanted to take a moment to wish you a very happy birthday! 🎉
+    </p>
+
+    <p>
+        keep exploring, keep smiling, and keep being the amazing person you are. May this year be
+        filled with love, laughter, and all the things that make you happiest. 💖
+    </p>
+
+    <h3>Have a wonderful birthday, Aabha! 🎈</h3>
+
+    <p>Ritesh ✨</p>
+
+    </section>
+    <script>
+        function showMessage() {
+            document.getElementById("secret").style.display = "block";
+        }
+    </script>
+</body>
+</html>
